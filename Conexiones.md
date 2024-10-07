@@ -21,6 +21,22 @@ En las siguientes dos imágenes se muestra la conexión desde los puertos BNC, d
 ![WhatsApp Image 2024-10-07 at 4 21 54 PM](https://github.com/user-attachments/assets/031bad75-56c3-4a0f-ae7a-8dfa3d944f02)
 ![WhatsApp Image 2024-10-07 at 4 21 22 PM](https://github.com/user-attachments/assets/e3112a7a-31fb-4362-88b9-6a2e858260b9)
 
+En la siguiente imagen se tiene una visión frontal de la conexión usual al medir transistores con toda la instrumentación, en el circulo rojo se resaltan los dos puertos a usar para medir voltaje con el voltimetro desde el panel frontal, mientras que en el circulo azul se muestra la conexión a otra fuente de voltaje que se conectará al puerto de gate o de base dependiendo del elemento, cabe resaltar que esta fuente adicional al arreglo mostrado originalmente no está interconectada a los otros instrumentos además de que no se programó para los fines anteriormente usados.
+
+![WhatsApp Image 2024-10-07 at 5 49 55 PM](https://github.com/user-attachments/assets/925a8da0-93cb-4f40-97e4-0eab261d31ea)
+
+En la siguiente imagen se muestra el Dewar donde se introduce el nitrógeno íquido y se insertan los componentes por medio del brazo del banco de pruebas, dicho dewar antes de poder ser usado con estos fines debe de generarse vacio en su camara en la doble pared, para ello se usa una bomba la cual se conecta por medio de una manguera como se puede ver en la conexión encerrada en el circulo rojo, para poder nivelar el vacio en la camara de doble pared se ajusta la tuerca que se encuentra al lado de la conexión de la manguera:
+
+![WhatsApp Image 2024-10-07 at 4 28 17 PM](https://github.com/user-attachments/assets/903d5157-8afd-4fae-9ccf-145779bcaa27)
+ 
+A continuación se muestra la bomba que genera el vacío en el Dewar, la bomba que se ha usado hasta el momento se enciende por medio de un interruptor que se encuentra en su cable a poder, una vez prendida la bomba se debe de esperar al menos 10 minutos para asegurar que se tiene la zona de vacío en el Dewar:
+
+![WhatsApp Image 2024-10-07 at 4 28 24 PM](https://github.com/user-attachments/assets/f4a0a57a-8551-4e9f-b951-31e180b9b2b6)
+
+Lo que se muestra a continuación unos interruptores de contacto ubicados al inicio y final de carrera para la banda, estos sensores NO tienen conexión y no cumplen un papel en la conexión propuesta en este texto ni en su programación:
+
+![WhatsApp Image 2024-10-07 at 4 25 48 PM (1)](https://github.com/user-attachments/assets/0370d0a4-4dea-4a85-8a20-31006f7e013b)
+![WhatsApp Image 2024-10-07 at 4 25 57 PM](https://github.com/user-attachments/assets/6b257a43-7902-43c6-b49d-60ec51a8d8ea)
 
 
 
